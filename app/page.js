@@ -11,7 +11,7 @@ export default function HomePage() {
           <Reveal>
             <p className="mb-5 inline-flex items-center gap-2 rounded-lg border border-cyan-300/30 bg-cyan-300/10 px-3 py-2 text-sm font-medium text-cyan-100">
               <BadgeCheck size={16} aria-hidden="true" />
-              AWS Certified Cloud Practitioner
+              AWS Certified Solutions Architect
             </p>
           </Reveal>
 

@@ -85,7 +85,7 @@ export default function AboutPage() {
 
       <section className="mt-16 grid gap-5 lg:grid-cols-3">
         {[
-          "AWS Certified Cloud Practitioner with hands-on AWS, Docker, Kubernetes, Terraform, and CI/CD practice.",
+          "AWS Certified Solutions Architect with hands-on AWS, Docker, Kubernetes, Terraform, and CI/CD practice.",
           "Strong fundamentals in Linux, networking, infrastructure automation, and cloud operations workflow.",
           "Full-stack MERN experience helps me understand how applications behave after deployment.",
         ].map((item, index) => (

@@ -94,7 +94,7 @@ export default function ResumePage() {
               </p>
 
               <p className="mt-2 text-sm font-semibold text-white">
-                AWS Certified Cloud Practitioner
+                AWS Certified Solutions Architect
               </p>
             </div>
 
@@ -439,7 +439,7 @@ export default function ResumePage() {
               </p>
 
               <p className="mt-3 font-semibold text-white">
-                AWS Certified Cloud Practitioner
+                AWS Certified Solutions Architect
               </p>
             </div>
 

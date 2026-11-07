@@ -50,7 +50,7 @@ export default function CertificationsPage() {
       <section className="mt-10 grid gap-4 md:grid-cols-4">
         {[
           {
-            value: "12+",
+            value: "13+",
             label: "Certifications",
           },
           {
