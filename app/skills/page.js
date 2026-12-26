@@ -1,10 +1,13 @@
 import {
-  Boxes,
   Cloud,
-  Code2,
-  Database,
+  Boxes,
   GitBranch,
+  Activity,
+  Workflow,
+  Terminal,
   Network,
+  Database,
+  Code2,
 } from "lucide-react";
 import SectionHeader from "@/components/SectionHeader";
 import { PageMotion, Reveal } from "@/components/Reveal";
